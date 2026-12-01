@@ -6,7 +6,13 @@ A Windows desktop app that schedules and runs repetitive tasks in a browser-base
 
 **Personal project, Sep–Nov 2026 · C#, .NET 8, WPF, JavaScript · AI-assisted · 51 public releases (v1.1.3 to v1.26.1)**
 
-[中文說明](#中文說明)
+[User guide](docs/user-guide.md) · [Changelog](CHANGELOG.md) · [中文說明](#中文說明)
+
+![Home page](docs/images/home.png)
+
+![Scheduled tasks page](docs/images/auto-tasks.png)
+
+The images are rendered from the v1.26.1 interface with empty or sample data.
 
 ## Features
 
@@ -39,9 +45,9 @@ The `.nupkg` and `.json` files are for the in-app updater; you do not need to op
 
 ## Update
 
-The app checks for updates hourly while it is open. You can also check from **Settings → About**. After you confirm, it stops running tasks, installs the update and restarts. Settings, schedules and activation data in `user-data` are kept. Enabled schedules resume after the restart; other tasks have to be started again.
+The app checks for updates hourly while it is open. You can also check from **Settings → About**. After you confirm, it stops running tasks, installs the update and restarts. Settings, schedules and activation data in `user-data` are kept. Enabled schedules resume after the restart; repeating battle runs have to be started again by hand.
 
-Changes are listed in the [release notes](https://github.com/kley9903/GameAutomation/releases) (Chinese).
+See the [changelog](CHANGELOG.md) for a summary and the [release notes](https://github.com/kley9903/GameAutomation/releases) (Chinese) for every version.
 
 ## How it was built
 
@@ -57,7 +63,9 @@ This is an unofficial personal tool, not affiliated with or endorsed by the game
 
 **安裝：** 在[最新版本](https://github.com/kley9903/GameAutomation/releases/latest)下載 `GameAutomation-win-Portable.zip`，完整解壓後執行 `GameAutomation.exe`，輸入啟用碼。需要 64 位元 Windows 10／11 及 Microsoft Edge；程式未附 Windows 程式碼簽章，系統可能會顯示警告。
 
-**更新：** 程式開啟時每小時檢查一次，也可到「設定 → 關於」按「檢查更新」。確認後會停止任務、安裝並重新啟動，`user-data` 內的設定、排程和啟用資料會保留。已啟用的排程會自動恢復，其他任務要重新開始。
+**更新：** 程式開啟時每小時檢查一次，也可到「設定 → 關於」按「檢查更新」。確認後會停止任務、安裝並重新啟動，`user-data` 內的設定、排程和啟用資料會保留。已啟用的排程會自動恢復，推關與虎牢循環要手動啟動。
+
+詳細步驟見[使用說明](docs/user-guide.md#使用說明)，版本摘要見[更新摘要](CHANGELOG.md)。
 
 **AI 協作：** 程式碼主要由 AI 工具（Codex、Claude Code）撰寫；作者負責需求、技術判斷、整合及測試驗收。
 
