@@ -4,6 +4,11 @@ Highlights of the public releases / 公開版本重點. Small fixes are grouped 
 
 | Version | Date (2026) | Highlights | 重點 |
 |---|---|---|---|
+| 1.33.0 | 6 Dec | Updated challenge skill priorities; pause and settle after clearing the target stage; game window startup fix | 更新過關斬將秘笈順序、達標暫停結算、修復遊戲視窗啟動 |
+| 1.32.0 | 6 Dec | New multi-window challenge page with talent selection and draggable skill priorities; lower memory use | 新增多視窗過關斬將、天賦選擇、拖動秘笈排序、減少記憶體累積 |
+| 1.30–1.31 | 4 Dec | Draw records with export and reward filters; more security presets | 抽卡記錄、資料匯出與獎勵黑名單、補上治安組合 |
+| 1.29.0 | 3 Dec | Seven combat teams; weapon collection progress; smoother task tabs | 戰鬥開放第七隊、武器圖鑑與進度、任務頁籤動畫 |
+| 1.27–1.28 | 3 Dec | Window detection fixes; expanded shop and security presets; refreshed home layout and collapsible sidebar | 修復視窗偵測、擴充商店治安組合、首頁與可收合側欄改版 |
 | 1.26.1 | 27 Nov | Fixed detection that found only one of several game windows | 修復多視窗只偵測到單一視窗 |
 | 1.26.0 | 26 Nov | In-window update prompt; game windows share a single GPU; new sidebar style | 視窗內更新提醒、共用 GPU、側邊欄改版 |
 | 1.25.0 | 25 Nov | Tools page with batch code redemption | 新增「小功能」與批次兌換碼 |

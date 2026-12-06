@@ -4,21 +4,22 @@ A Windows desktop app that schedules and runs repetitive tasks in a browser-base
 
 [![Latest release](https://img.shields.io/github/v/release/kley9903/GameAutomation)](https://github.com/kley9903/GameAutomation/releases/latest)
 
-**Personal project, Sep–Nov 2026 · C#, .NET 8, WPF, JavaScript · AI-assisted · 51 public releases (v1.1.3 to v1.26.1)**
+**Personal project, Sep 2026–present · C#, .NET 8, WPF, JavaScript · AI-assisted**
 
 [User guide](docs/user-guide.md) · [Changelog](CHANGELOG.md) · [中文說明](#中文說明)
 
 ![Home page](docs/images/home.png)
 
-![Scheduled tasks page](docs/images/auto-tasks.png)
+Current development interface, rendered on 7 Dec 2026 with empty, isolated data. The released version may differ slightly.
 
-The images are rendered from the v1.26.1 interface with empty or sample data.
+目前開發介面（2026-12-07），使用空白隔離資料渲染；已發布版本可能略有不同。
 
 ## Features
 
 - **Scheduling:** run tasks at set times or on demand, duplicate and enable or disable them, and see today's status on the home page.
 - **Game windows:** keep separate logins per window, set 6–60 FPS for each, and assign tasks to one or several windows.
 - **Task automation:** combat dispatch, shop purchases, bounty missions, chest opening, warehouse collection and other in-game routines.
+- **Challenge mode:** run 過關斬將 across selected windows, choose talents and skill priorities, and stop after clearing the target stage.
 - **Data collection:** gather supported in-game lists and export them to Excel.
 - **Batch code redemption:** paste codes, remove duplicates and redeem them window by window.
 - **Desktop experience:** Traditional Chinese, Simplified Chinese and English; light and dark themes; system tray; operation log.
@@ -59,7 +60,7 @@ This is an unofficial personal tool, not affiliated with or endorsed by the game
 
 在 Windows 上為一款瀏覽器策略遊戲排程及執行重複操作的桌面工具，可管理多個遊戲視窗。本倉庫只放發行檔，原始碼不公開。
 
-**功能：** 定時任務、多視窗管理、出兵、商店、治安、開箱、倉庫、資料收集與 Excel 匯出、批次兌換碼；介面支援繁體中文、简体中文及 English。
+**功能：** 定時任務、多視窗管理、出兵、商店、治安、開箱、倉庫、過關斬將（多視窗、天賦與秘笈優先順序、達標停止）、資料收集與 Excel 匯出、批次兌換碼；介面支援繁體中文、简体中文及 English。
 
 **安裝：** 在[最新版本](https://github.com/kley9903/GameAutomation/releases/latest)下載 `GameAutomation-win-Portable.zip`，完整解壓後執行 `GameAutomation.exe`，輸入啟用碼。需要 64 位元 Windows 10／11 及 Microsoft Edge；程式未附 Windows 程式碼簽章，系統可能會顯示警告。
 

@@ -22,7 +22,8 @@ After importing old data, schedules stay paused until you check them and reopen 
 | Auto tasks | Create, edit, duplicate, enable or run scheduled tasks |
 | Combat | Set cities and teams, and enable auto dispatch per window |
 | Shop, Security | Run shop purchases and bounty missions with saved presets |
-| Tools | Redeem codes in batches; view the book collection |
+| 過關斬將 (Challenge) | Select windows, set a target stage, and arrange talents and skill priorities |
+| Tools | Redeem codes in batches; view the book collection and draw records |
 | Settings | Language, appearance, windows, schedule and updates |
 
 War, mail and label tasks, Hulao, Collect and the operation log are hidden until **Management features** is enabled in Settings.
@@ -53,6 +54,10 @@ Go to **Settings → About**, check for updates and confirm the restart. The app
 6. 在「自動任務」新增任務，或從主頁「快速操作」直接開始。
 
 匯入舊資料後排程會先暫停，確認設定後重新開啟助手。宣戰、發信、城標、收集、虎牢及操作日誌預設隱藏，在設定開啟「管理功能」後才會顯示。
+
+## 過關斬將
+
+在「過關斬將」選擇要執行的視窗，設定目標關卡、天賦與秘笈優先順序，再開始執行。各視窗可同時進行，打過目標關卡後會暫停並結算。
 
 ## 更新
 
