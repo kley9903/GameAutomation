@@ -4,7 +4,7 @@ A Windows desktop app that schedules and runs repetitive tasks in a browser-base
 
 [![Latest release](https://img.shields.io/github/v/release/kley9903/GameAutomation)](https://github.com/kley9903/GameAutomation/releases/latest)
 
-**Personal project, Sep 2026–present · C#, .NET 8, WPF, JavaScript · AI-assisted**
+**Personal project, Sep 2026–present · C#, .NET 8, WPF, JavaScript**
 
 [User guide](docs/user-guide.md) · [Changelog](CHANGELOG.md) · [中文說明](#中文說明)
 
@@ -50,10 +50,6 @@ The app checks for updates hourly while it is open. You can also check from **Se
 
 See the [changelog](CHANGELOG.md) for a summary and the [release notes](https://github.com/kley9903/GameAutomation/releases) (Chinese) for every version.
 
-## How it was built
-
-The code was written mainly by AI coding tools (Codex and Claude Code). I set the requirements, made the technical decisions, integrated the work, and tested and accepted the releases.
-
 This is an unofficial personal tool, not affiliated with or endorsed by the game's developer or publisher.
 
 ## 中文說明
@@ -67,7 +63,5 @@ This is an unofficial personal tool, not affiliated with or endorsed by the game
 **更新：** 程式開啟時每小時檢查一次，也可到「設定 → 關於」按「檢查更新」。確認後會停止任務、安裝並重新啟動，`user-data` 內的設定、排程和啟用資料會保留。已啟用的排程會自動恢復，推關與虎牢循環要手動啟動。
 
 詳細步驟見[使用說明](docs/user-guide.md#使用說明)，版本摘要見[更新摘要](CHANGELOG.md)。
-
-**AI 協作：** 程式碼主要由 AI 工具（Codex、Claude Code）撰寫；作者負責需求、技術判斷、整合及測試驗收。
 
 本工具為非官方個人作品，與遊戲開發商及發行商無關。
